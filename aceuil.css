@@ -1,0 +1,522 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Pacifico', cursive;
+}
+:root{
+    --white-color: #ffffff;
+    --primary-color: #dbdbd2;
+    --secondary-color: #ddcf61;
+    --text-color: #161313;
+    --autre_color:#29468b;
+    --gris-color: #c5c2c2;
+    --tranparent-color:  rgba(125, 130, 37, 0.248);
+}
+body{
+    width: 100%;
+}
+header{
+    background-color: var(--primary-color);
+    height: 95px;
+    padding: 1em;
+    width: 100%;
+    align-items: center;
+    
+    display: flex;
+    
+    justify-content:space-between ;
+    
+    img{
+        width:260px ;
+        height: 95px;
+    }
+    nav{
+        /* background-color: var(--secondary-color); */
+        display: flex;
+        height: 100%;
+        gap: 150px;
+        align-items: center;
+        justify-content: center;
+        ul{
+            display: flex;
+            gap: 15px;
+            list-style: none;
+            li{
+                a{
+                    color: var(--text-color);
+                    text-decoration: none;
+                    font-size: 20px;
+                    font-weight: bold;
+                    transition: color 0.3s ease;
+                    &:hover{
+                        color:var(--secondary-color);
+                    }
+                }
+            }
+        }
+    }
+}
+.reserva{
+    background-color: var(--autre_color);
+    border-radius: 20px;
+    padding: 1em 3em 1em 2em;
+    li{
+        list-style: none;
+    }
+    li a{
+        color: var(--primary-color);
+        font-weight: bold;
+        text-decoration: none;
+        
+        &:hover{
+            color: var(--text-color);
+        }
+    }
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    width: 100%;
+}
+.section1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+     background: linear-gradient(to right,var(--white-color) 20%,var(--primary-color) 5%, var(--gris-color) 100%);
+    img{
+        width: 100vw;
+        height: 550px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+        &:hover{
+            transform: scale(.99);
+        }
+    }
+}
+.imageshotel{
+    display: flex;
+    flex-direction: column;
+   
+   
+    /* padding: 2em; */
+    justify-content: center;
+    
+}
+
+span h1{
+
+    color: var(--primary-color);
+    font-size: 100px;
+  
+    text-align: center;
+    text-wrap: nowrap;
+    margin-top: 2em;
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.inputes{
+    display: flex;
+    
+    gap: 70px;
+    justify-content: center;
+    position: absolute;
+    padding: 1em;
+    top: 570px;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: row;
+    .jaune_retour_recherche_nb_persones{
+        display: flex;
+        gap: 50px;
+        background-color: var(--secondary-color);
+        padding: 1em;
+        border-radius: 0em 1em 1em 1em;
+    }
+    span{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+    span label{
+        color: var(--white-color);
+        font-size: 1.5em;
+        letter-spacing: 1.5px;
+        font-weight: bold;
+        text-wrap: nowrap;
+    }
+    span input{
+        padding: 0.5em;
+        border-radius: 5px;
+        border: none;
+        font-size: 16px;
+        font-weight: bold;
+        outline: none;
+        background-color: transparent;
+    }
+    span input[type="number"]{
+        width: 100px;
+        border: 1px solid var(--autre_color);
+    }
+    span input[type="search"]{
+        
+        border-radius: 5px;
+        background-color: var(--autre_color);
+        color: var(--white-color);
+        text-align: center;
+        font-size: 18px;
+        border: none;
+        width: 150px;
+        
+    }
+}
+
+.section2{
+
+    background: linear-gradient(to right,var(--white-color) 20%,var(--primary-color) 5%, var(--gris-color) 100%);
+    display: flex;
+    
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    
+    justify-content: center;
+    
+    
+    width: 100%;
+    .image{
+        width: 50vw;
+        height: 100%;
+        
+    }
+    .image img{
+        width: 650px;
+        
+        
+        object-fit: cover;
+        border-radius: 20px;
+        padding: 2em;
+    }
+    .description_center{
+        display: flex;
+        padding: 2em;
+        
+        align-items: center;
+        
+        flex-direction: column;
+        gap: 20px;}
+
+    h2{
+        color: var(--primary-color);
+        font-size: 40px;
+        font-weight: bold;
+        color: var(--text-color);
+        text-wrap: nowrap;
+        
+        
+    
+    }
+    .description{
+        display: flex;
+        flex-direction: row;
+        width: 600px;
+        text-wrap: wrap;
+    
+        gap: 30px;
+    p{
+        color: var(--text-color);
+        font-size: 18px;
+        
+        max-width: 900px;}
+    }}
+    .desc1 {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        span{
+            font-size: 50px;
+        }
+    }
+.section3{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 50px;
+    width: 100%;
+    flex-wrap: wrap;;
+   
+    
+    
+    .description_hebergement{
+        display: flex;
+        
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 2em;
+        gap: 30px;
+        width: 480px;
+        h2{
+            color: var(--primary-color);
+            font-size: 40px;
+            font-weight: bold;
+            color: var(--text-color);
+            text-wrap: nowrap;
+        }
+        p{
+            color: var(--text-color);
+            font-size: 1.6em;
+            
+            max-width: 900px;}}
+        }
+        button{
+            
+            color: var(--text-color);
+            font-weight: bold;
+            width: 200px;
+            border: none;
+            padding: 1em 2em;
+            border-radius: 5px;
+            a{
+                color: var(--text-color);
+                text-decoration: none;
+            }
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            &:hover{
+                background-color: var(--secondary-color);
+            }
+        }
+    .imageHebergement{
+        padding-right: 1em;
+        
+        img{
+            width:450px; ;
+            height: 370px;
+            object-fit: cover;
+            border-radius: 100px;
+            transition: transform 0.1s ease;
+            &:hover{
+            transform: scale(.99);
+        }
+        }
+    }
+    .section4{
+        background: linear-gradient(to right,var(--white-color) 30%,var(--primary-color) 10%, var(--gris-color) 100%);
+    }
+
+.section5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    padding: 2em;
+    h1{
+        margin-left: 100px;
+    }
+    
+    .chambres{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+        .appartemnet, .chambre_familliale, .chambre_standard{
+            width: 320px;
+            height: 300px;
+            border-radius: 10px;
+            padding: 1em;
+            background-color:var(--white-color);
+            display: flex;
+            flex-direction: column;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            h3{
+                color: var(--white-color);
+                font-size: 23px;
+                letter-spacing: .8px;
+                font-weight: bold;
+                
+                text-wrap: nowrap;
+                position: absolute;
+                font-weight: bold;
+                margin-top: 80px; 
+                margin-left: 30px;
+                transition: transform 0.3s ease;
+                &:hover{
+                transform: scale(1.2);
+            } 
+                
+                    
+            }
+        }
+    }
+    img{
+        width: 250px;
+        
+        object-fit: cover;
+        transition: transform 0.3s ease;
+       
+       
+        /* &:hover{
+            transform: scale(.99);
+        }  */
+    }
+    
+    .heberrgements{
+        width: 100%;
+        
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        text-align: center;
+        h2{
+        color: var(--primary-color);
+        font-size: 28px;
+        font-weight: bold;
+        color: var(--text-color);
+        text-wrap: nowrap;
+        width: 250px;
+        padding: .2em;
+        border-radius: 10px;
+        
+        background-color: var(--secondary-color);
+
+    }}
+    button{
+        color: var(--text-color);
+        background-color: var(--secondary-color);
+        font-weight: bold;
+        width: 200px;
+        border: none;
+        padding: 1em 2em;
+        border-radius: 5px;
+        a{
+            color: var(--text-color);
+            text-decoration: none;
+        }
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        &:hover{
+            background-color: var(--primary-color);
+        }
+    }
+}
+.section6{
+    background-image: url("https://www.lachotel.com/wp-content/uploads/2018/12/superior-lake-view-room-news-2-605x465.jpg");
+    background-size: cover;
+    height: 700px;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: var(--white-color);
+    
+    h1{
+        font-size: 70px;
+        background-color: var(--tranparent-color);
+        box-shadow: 2px 12px 5px rgba(0, 0, 0, 0.3);
+   
+    }
+    h2{
+        font-size: 40px;
+        background-color: var(--tranparent-color);
+        padding: .1em;
+        box-shadow: 2px 12px 5px rgba(0, 0, 0, 0.3);
+    }
+    
+    p{
+        width: 700px;
+        padding: 1em;
+        color: var(--white-color);
+        font-size: 26px;
+        background-color: var(--tranparent-color);
+        backface-visibility: hidden;
+        box-shadow: 2px 12px 5px rgba(0, 0, 0, 0.3);
+        border-radius: 20px;
+    }
+    
+}
+footer{
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: var(--text-color);
+    background-color: var(--primary-color);
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+}
+.footerdiv{
+    display: flex;
+    gap: 20px;
+    
+    flex-direction: row;
+    
+    
+    .logo_para{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        img{
+            width: 230px;
+        }
+        
+        
+        p{
+            
+            font-size: 18px;
+            font-weight: bold;
+            width: 500px;
+            border-radius: 10px;
+            border: 1px solid var(--white-color);
+            padding: 1em;
+            text-align: start;
+        }
+    }
+    .lacetoile_mail_facebook_whatsApp_insta{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        justify-content: center;
+        gap: 20px;
+        h2{
+            letter-spacing: 1px;
+        }
+        a{
+            text-decoration: none;
+            color: var(--white-color);
+        }
+        .spanimg{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+
+            
+            img{
+                width: 30px;
+                transition: transform 0.3s ease;
+                &:hover{
+                    transform: scale(1.2);
+                }
+            }
+        }
+    }
+}
